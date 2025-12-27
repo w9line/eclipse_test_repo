@@ -1,0 +1,19 @@
+# Environment
+.env
+.env.local
+.env.production
+
+# Secrets
+*.pem
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+*.log
+
+# But some files are already committed! 🙈
