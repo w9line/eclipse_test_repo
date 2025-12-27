@@ -1,0 +1,5 @@
+2024-01-15 10:30:00 INFO Starting application...
+2024-01-15 10:30:01 DEBUG Database connection: postgres://admin:secretpass@localhost:5432/app
+2024-01-15 10:30:02 DEBUG API Key loaded: sk_live_HbH5aNLx0H77iGdSdS0eWrkD
+2024-01-15 10:30:05 INFO User login: admin@company.com
+2024-01-15 10:30:10 DEBUG Auth token: eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyIjoiYWRtaW4ifQ.6ia/d6IPiXejPF035p+RAtx0wZGpOVrh

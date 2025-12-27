@@ -1,0 +1,13 @@
+stages:
+  - build
+  - deploy
+
+variables:
+  POSTGRES_PASSWORD: "gitlab_db_password"
+  SECRET_KEY: "django_secret_key_for_ci"
+
+deploy:
+  script:
+    - echo $DEPLOY_TOKEN
+  variables:
+    DEPLOY_TOKEN: "glpat-c1hfw5jgKF56Z0cMzTgo"
