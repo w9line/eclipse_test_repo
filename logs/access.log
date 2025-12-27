@@ -1,0 +1,5 @@
+[2024-01-15 10:23:45] User login: john.doe@company.com from 192.168.1.100
+[2024-01-15 10:25:12] Password reset requested for: jane.smith@example.org
+[2024-01-15 10:30:00] Admin access: admin@internal.corp from 10.0.0.50
+[2024-01-15 11:00:00] Failed login attempt: hacker@evil.com from 203.0.113.42
+[2024-01-15 11:05:00] User registered: new.user@gmail.com phone: +1-555-987-6543

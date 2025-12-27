@@ -1,0 +1,12 @@
+name: Deploy
+on: push
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Deploy
+        env:
+          GITHUB_TOKEN: ghp_hs5J3VuL1FFKfP6zLM3v98RAcdXe0w6Qsj69
+        run: ./deploy.sh

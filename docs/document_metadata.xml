@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties">
+  <dc:creator>John Developer</dc:creator>
+  <cp:lastModifiedBy>Jane Admin</cp:lastModifiedBy>
+  <dcterms:created>2024-01-15T10:30:00Z</dcterms:created>
+  <cp:company>Acme Corporation Internal</cp:company>
+  <cp:category>Confidential</cp:category>
+</cp:coreProperties>

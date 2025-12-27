@@ -1,0 +1,20 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_PASSWORD: DuWW6pw18CO2Xt8UM0Uusc0t
+      POSTGRES_USER: admin
+      POSTGRES_DB: app
+    ports:
+      - "5432:5432"
+  
+  redis:
+    image: redis:7
+    command: redis-server --requirepass o33LKZL6HWOB9cbK
+    
+  mongo:
+    image: mongo:6
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: T3xwyBjAmKMYzioltE2b

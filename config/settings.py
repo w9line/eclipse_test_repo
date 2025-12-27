@@ -1,0 +1,8 @@
+# Application Settings
+DEBUG = False
+SECRET_KEY = "2jAROtQuDFxCVshWCOSclslknxwzVEM2qGUb3OXpZNkQC2eipn"
+
+# Admin credentials (CHANGE IN PRODUCTION!)
+ADMIN_PASSWORD = "GWxuBHu8XX2yzg3B"
+API_SECRET = "O6UD0zaKAQGTLUtO0Hx4HNTjsz4SYGII"
+ENCRYPTION_KEY = "tbj9smi32lQ2JUCq2Cw8Iju9cwqsx3xD"

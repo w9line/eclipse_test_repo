@@ -1,0 +1,7 @@
+# JWT Configuration
+JWT_SECRET = "r5ZxBRxpqOdRfbsMbvtR18ezr3dPtLYy"
+JWT_ALGORITHM = "HS256"
+JWT_EXPIRATION = 3600
+
+# Example token (for testing)
+EXAMPLE_TOKEN = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWV9.dC8/hPYX0LLU4yBljZWw7KzjWudh1vOq1UohTsjL0KY"

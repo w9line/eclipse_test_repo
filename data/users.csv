@@ -1,0 +1,6 @@
+id,name,email,phone,created_at
+1,John Doe,john.doe@company.com,+1-555-123-4567,2024-01-15
+2,Jane Smith,jane.smith@example.org,+44 20 7946 0958,2024-02-20
+3,Admin User,admin@internal.corp,+7 (495) 123-45-67,2024-03-01
+4,Test User,test.user@test.local,+1 (800) 555-0199,2024-03-15
+5,Ivan Petrov,ivan.petrov@company.ru,+7 999 888 77 66,2024-04-01

@@ -1,0 +1,10 @@
+# Image EXIF Metadata
+FileName: office_photo.jpg
+Make: Apple
+Model: iPhone 14 Pro
+DateTimeOriginal: 2024:01:15 10:30:45
+GPSLatitude: 55.7558 N
+GPSLongitude: 37.6173 E
+GPSAltitude: 156 m
+Artist: John Developer
+Copyright: Acme Corporation 2024

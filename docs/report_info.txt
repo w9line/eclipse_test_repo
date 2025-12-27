@@ -1,0 +1,6 @@
+%PDF-1.4
+/Author (John Developer - john.developer@company.internal)
+/Creator (Microsoft Word 2019)
+/Producer (Adobe PDF Library 15.0)
+/Title (Internal Security Report Q4 2024)
+/Company (Acme Corp Confidential)
